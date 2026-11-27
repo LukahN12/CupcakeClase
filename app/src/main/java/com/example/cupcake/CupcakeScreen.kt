@@ -109,7 +109,7 @@ fun CupcakeApp(
                 }
             }
 
-               composable(route = CupcakeScreen.Flavor.name) {
+                 composable(route = CupcakeScreen.Flavor.name) {
                 val context = LocalContext.current
                 SelectOptionScreen(
                     subtotal = uiState.price,
